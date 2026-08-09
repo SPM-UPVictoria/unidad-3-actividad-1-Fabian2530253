@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.astrea.core.NaveTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s -- in com.astrea.core.NaveTest
